@@ -13,7 +13,6 @@ public class Platform : MonoBehaviour
         target = PointB.position;
     }
 
-    // Update is called once per frame
     void Update()
     {
         platform.position = Vector3.MoveTowards(platform.position, target, speed * Time.deltaTime);
