@@ -1,1 +1,1 @@
-2do trabajo practico que trata de un videojuego plataformero 3D en donde tu objetivo es agarrar todas las monedas para ganar
+Trabajo final que consiste en un videojuego plataformero 3d, en donde tenes que agarrar todas las monedas para ganar a medida que vas pasando por diferentes plataformas y portales.
